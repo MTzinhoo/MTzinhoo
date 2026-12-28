@@ -1,127 +1,51 @@
-# 👨‍💻 Miguel Terra
+<h1 align='center'> Hi there 👋, I'm Miguel Terra ☠️ </h1>
 
-**`Desenvolvedor FullStack`**
+<p align="center">
+  <a href = "mailto:felipeshinkae97@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+  <a href="https://www.linkedin.com/in/fshinkae/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+</p>
 
-Me chamo **Miguel Ximarelli Terra Silva**, sou apaixonado por tecnologia, inovação e desenvolvimento de soluções digitais. Atualmente, estou cursando **Análise e Desenvolvimento de Sistemas (ADS)**, buscando constantemente aprimorar meus conhecimentos e habilidades na área de tecnologia. Tenho experiência com **Tecnologia da Informação, infraestrutura de redes, análise de dados, Excel e Power BI**. Também tenho interesse em desenvolvimento de software, aplicações web e mobile, Inteligência Artificial e automação de processos. Acredito no poder da tecnologia para transformar ideias em soluções e estou sempre em busca de novos desafios e oportunidades para evoluir profissionalmente.
+<h2 align='center'>☠️ My GitHub Stats ☠️ </h2>
+<div style="display: inline_block" align="center">
+  <a href="https://github.com/fshinkae">
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=fshinkae&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fshinkae&layout=compact&langs_count=7&theme=dark"/>
+</div>
+ 
+<h2 align='center'>☠️ Tools I Use ☠️ </h2>
+  
+```dart
+// tools_I_use organized
+class About extends Me { 
+  const myTools = {  
+    "ProgramingLanguages" : { "Javascript", "TypeScript", "Java" },
+    "OtherLanguages" : { "HTML", "CSS", "Bash", "Json", "Markdown" },
+    "Database" : { "MySQL", "MongoDB" },
+    "Editors" : { "Vscode", "Eclipse" },
+    "Platforms" : { "Linux", "Windows" },
+    "OtherTools" : { "Express", "Sequelize", "Nodejs", "Git", "Figma"  }
+  };
+}
+```
 
----
+<h4>🌱  I'm currently learning...</h4>
+<p >
+   <img src="https://img.shields.io/badge/node.js%20-%23339933.svg?&style=for-the-badge&logo=node.js&logoColor=white" />&nbsp;&nbsp;&nbsp;&nbsp;
+   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />&nbsp;&nbsp;&nbsp;&nbsp;
+   <img src="https://img.shields.io/badge/mongodb-20232A?style=for-the-badge&logo=mongodb&logoColor=green" />&nbsp;&nbsp;&nbsp;
+   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white <img src=" />&nbsp;&nbsp;&nbsp;
+ </p>
 
-### 🤖 Linguagens e Tecnologias
-
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Next.js" 
-    title="Next.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Bootstrap"
-    title="Bootstrap" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Tailwind" 
-    title="Tailwind"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="SASS" 
-    title="SASS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Laravel" 
-    title="Laravel"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JQuery" 
-    title="JQuery"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-
-<br/>
-<br/>
+<p align="center">
+  <div>
+  <h4>🕹️ To have fun and spend time......</h4>
+  <img align="left" href = "https://steamcommunity.com/id/MTzinhoo" src="https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white" />
+  <img align="left" href = "https://www.twitch.tv/mtzwo" src="https://img.shields.io/badge/Twitch-%239146FF.svg?style=for-the-badge&logo=Twitch&logoColor=white" />
+  <img align="left" href = "@mtfofuxo
+      " src="https://img.shields.io/static/v1?style=for-the-badge&message=Discord&color=5865F2&logo=Discord&logoColor=FFFFFF&label=" />
+  <br>
+  </div>
+ <img width=400 height=200 align="right" src="https://media3.giphy.com/media/aNqEFrYVnsS52/giphy.gif?cid=ecf05e47gxx510y64b0cedyxb9jnojabzle7l9umnpiadviy&rid=giphy.gif&ct=g"/>
+</p>
 
 ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=a64ogjhvoq59c4r341hmfobms)
