@@ -123,3 +123,5 @@ Me chamo **Miguel Ximarelli Terra Silva**, sou apaixonado por tecnologia, inova√
 
 <br/>
 <br/>
+
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=a64ogjhvoq59c4r341hmfobms)
