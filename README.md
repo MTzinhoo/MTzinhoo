@@ -1,19 +1,8 @@
-# 👩🏻‍💻 Miguel Terra
+# 👨‍💻 Miguel Terra
 
 **`Desenvolvedor FullStack`**
 
 Me chamo **Miguel Ximarelli Terra Silva**, sou apaixonado por tecnologia, inovação e desenvolvimento de soluções digitais. Atualmente, estou cursando **Análise e Desenvolvimento de Sistemas (ADS)**, buscando constantemente aprimorar meus conhecimentos e habilidades na área de tecnologia. Tenho experiência com **Tecnologia da Informação, infraestrutura de redes, análise de dados, Excel e Power BI**. Também tenho interesse em desenvolvimento de software, aplicações web e mobile, Inteligência Artificial e automação de processos. Acredito no poder da tecnologia para transformar ideias em soluções e estou sempre em busca de novos desafios e oportunidades para evoluir profissionalmente.
-
-<p align="left">
-    
-  </a> 
-    <a href="https://github.com/MTzinhoo?tab=repositories">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/Larissakich?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </p>
 
 ---
 
