@@ -1,6 +1,6 @@
-# 👩🏻‍💻 Larissa Kich
+# 👩🏻‍💻 Miguel Terra
 
-**`Desenvolvedora FullStack`**
+**`Desenvolvedor FullStack`**
 
 Me chamo **Miguel Ximarelli Terra Silva**, sou apaixonado por tecnologia, inovação e desenvolvimento de soluções digitais. Atualmente, estou cursando **Análise e Desenvolvimento de Sistemas (ADS)**, buscando constantemente aprimorar meus conhecimentos e habilidades na área de tecnologia. Tenho experiência com **Tecnologia da Informação, infraestrutura de redes, análise de dados, Excel e Power BI**. Também tenho interesse em desenvolvimento de software, aplicações web e mobile, Inteligência Artificial e automação de processos. Acredito no poder da tecnologia para transformar ideias em soluções e estou sempre em busca de novos desafios e oportunidades para evoluir profissionalmente.
 
